@@ -35,9 +35,9 @@ function draw() {
     // circle
     stroke(255, 158, 89);
     translate(width / 5, height / 4);
-    for (var i = 0; i < 5000; i++) {
-        var cirDist = (max(random(0, 1), random(0, 1)) * width) / 10;
-        var angle = random(0, PI * 2);
+    for (var i = 0; i < 20000; i++) {
+        var cirDist = (max(random(0, 1), random(0, 1)) * width) / 5;
+        var angle = random(50, PI * 2);
         var c = createVector(cos(angle), sin(angle));
         c.mult(cirDist);
         point(c.x, c.y);
@@ -45,7 +45,7 @@ function draw() {
 
     // top line
     stroke(60, 230, 128);
-    for (var i = 0; i < 500; i++) {
+    for (var i = 0; i <1000; i++) {
         var lineX = random(80, 350);
         var lineY = random(20 - 10, 20 + 10);
         point(lineX, lineY);
@@ -75,7 +75,7 @@ function draw() {
         var sqX = random(100, 250);
         var sqY = random(80, 230);
         push();
-        rotate(-PI / 8);
+        rotate(-PI / 20);
         point(sqX, sqY);
         pop();
     }
@@ -86,7 +86,7 @@ function draw() {
         var sqBX = min(random(100, 250), random(100, 250));
         var sqBY = max(random(80, 230), random(80, 230));
         push();
-        rotate(-PI / 8);
+        rotate(-PI / 25);
         point(sqBX, sqBY);
         pop();
     }
